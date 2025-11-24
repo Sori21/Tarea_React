@@ -1,0 +1,92 @@
+/* === COLORES BASE === */
+:root {
+  --rosa-principal: #ff80b5;  
+  --rosa-oscuro: #e75489;     
+  --negro: #000000;
+  --blanco: #ffffff;
+}
+
+/* === GENERAL === */
+body {
+  background-color: var(--blanco);
+  color: var(--negro);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background-color: var(--rosa-principal) !important;
+}
+
+.navbar .nav-link,
+.navbar-brand {
+  color: var(--negro) !important;
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+  color: var(--rosa-oscuro) !important;
+}
+
+/* === BOTONES === */
+.btn-primary, .btn-outline-dark, .btn-secondary{
+  background-color: var(--rosa-principal);
+  color: var(--negro);
+  border: none;
+}
+
+.btn-primary:hover, .btn-outline-dark:hover {
+  background-color: var(--rosa-oscuro);
+  color: var(--blanco);
+  border-color: #000000;
+}
+
+/* === SECCIONES === */
+section, .container {
+  background-color: var(--blanco);
+}
+
+/* === TARJETAS === */
+.card {
+  border: 1px solid #f0f0f0;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  border-color: var(--rosa-principal);
+}
+
+.card-title {
+  color: var(--rosa-oscuro);
+}
+
+/* === FOOTER === */
+footer {
+  background-color: var(--rosa-principal);
+  color: var(--negro);
+}
+
+footer p {
+  margin: 0;
+  font-weight: 500;
+}
+.badge-primary{
+  background-color: var(--rosa-oscuro);
+  color: var(--negro);
+}
+.pagination .page-link {
+  color: var(--rosa-oscuro);
+  border-color: var(--negro); 
+}
+.pagination .page-link:hover {
+  color: var(--rosa-oscuro);
+  background-color: var(--rosa-principal); 
+  border-color: var(--blanco);
+}
+.carousel-item img {
+  height: 450px;
+  object-fit: cover;
+  width: 100%;
+}
+
